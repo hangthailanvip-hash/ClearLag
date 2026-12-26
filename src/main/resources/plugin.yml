@@ -1,0 +1,8 @@
+name: ClearLag
+version: 1.0
+main: com.anarchy.clearlag.ClearLag
+api-version: '1.21'
+commands:
+  clearlag:
+    description: Don dep thuc the va rac ngay lap tuc
+    permission: clearlag.admin
